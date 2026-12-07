@@ -1,0 +1,10 @@
+{
+  "name": "APEX-7 PRO",
+  "description": "Institutional Forex and Gold Automated Trading Terminal with 9-Agent Risk Management, MT5 Exness Integration, and Chart Photo Analysis",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
